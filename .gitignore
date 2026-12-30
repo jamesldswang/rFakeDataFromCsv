@@ -1,0 +1,17 @@
+# 打包產物（從 GitHub Releases 下載）
+rFakeDataFromCsv3_5.exe
+build/
+dist/
+*.spec
+
+# 實際測試資料與連線設定（config.csv 內含 Token）
+FD.csv
+config.csv
+
+# 舊版手冊：截圖露出 Token，已由 USER_GUIDE.md 取代
+*.docx
+
+# Python
+.venv/
+__pycache__/
+*.pyc

@@ -1,0 +1,4 @@
+5,,,,
+name,uid,1,2,3
+範例數值,DEMO@device001@value,10,20,30
+範例告警,DEMO@device001@alarm,0,1,0
